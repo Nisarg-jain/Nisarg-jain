@@ -17,7 +17,7 @@ I am a Master of Computer Applications (MCA) student specializing in **Artificia
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Java, Python, JavaScript (ES6+), HTML5, CSS3 |
-| **Frameworks & UI** | React.js, Tailwind CSS, React Router |
+| **Frameworks & UI** | React.js, Tailwind CSS, React Router, Node.JS |
 | **Tools & Platforms** | Git, GitHub, VS Code, Vite, Vercel |
 
 ---
